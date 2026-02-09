@@ -32,7 +32,7 @@ I build **production-ready web applications** using modern technologies, focusin
 **Currently:**
 - 🔭 Building AI-driven educational platforms
 - 🌱 Exploring advanced React patterns & system design
-- 💼 Freelancing with [Inscript Media House](https://inscriptmediahouse.com)
+- 💼 Freelancing with [Inscript Media House](https://inscript.me)
 - ⚡ Fun fact: I debug with console.log and I'm not ashamed!
 
 <br clear="right"/>
